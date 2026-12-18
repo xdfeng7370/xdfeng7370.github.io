@@ -134,8 +134,9 @@ body{
   scroll-margin-top: var(--sectionOffset);
 }
 
+.news,
 .home-section + .home-section{
-  margin-top: 64px;
+  margin-top: 38px;
 }
 
 /* 高屏上也能将最后一节对齐顶栏，扣除 .container 的底部留白。 */
@@ -143,7 +144,7 @@ body{
   min-height: calc(100vh - var(--sectionOffset) - 40px);
 }
 
-/* 页面大标题（About / Publications 等） */
+/* About 主标题 */
 .page-title{
   font-family: var(--font-sans);
   font-weight: 600;
@@ -265,13 +266,8 @@ body{
   .container{ max-width: 100%; }
 }
 
-/* ===== News block (index) ===== */
-.news{
-  margin-top: 38px;
-}
-
-/* ✅ 只改这一行：让 News 标题和 .name-title 一样（其余列表保持原样） */
-.news-title{
+/* News、Publications 和 Talks 共用的分节标题 */
+.section-title{
   font-family: var(--font-sans);
   font-weight: 600;
   font-size: 22px;
@@ -280,6 +276,7 @@ body{
   margin: 28px 0 24px;
 }
 
+/* ===== News block (index) ===== */
 .news-list{
   list-style: square;
   padding-left: 28px;
@@ -334,7 +331,6 @@ body{
 
 /* 小屏稍微缩一点 */
 @media (max-width: 820px){
-  .news-title{ font-size: 22px; }  /* 标题保持 22px（和 name-title 同款） */
   .news-list li{ font-size: 17px; }
 }
 
@@ -408,7 +404,7 @@ body{
 /* ===== Publications ===== */
 .pub-section{
   color: #b91c1c;
-  font-size: 1.5em;
+  font-size: 20px;
   font-weight:400;
   margin: 18px 0 10px;
   font-family: var(--font-sans, inherit);
