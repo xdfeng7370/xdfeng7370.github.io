@@ -16,22 +16,22 @@
       </div>
 
       <nav class="nav nav-desktop" id="topNav">
-        <a href="index.html">About</a>
-        <a class="active" href="research.html">Research</a>
-        <a href="publications.html">Publications</a>
-        <a href="talks.html">Talks</a>
+        <a href="index.html#about">About</a>
+        <a class="active" aria-current="page" href="research.html">Research</a>
+        <a href="index.html#publications">Publications</a>
+        <a href="index.html#talks">Talks</a>
         <a href="assets/CV.pdf?v=3ec55c1f010c" target="_blank" rel="noopener">CV</a>
       </nav>
 
-      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <button class="nav-toggle" id="navToggle" aria-controls="navMenu" aria-label="Open menu" aria-expanded="false">
         &#9776;
       </button>
 
       <div class="nav-menu" id="navMenu" aria-hidden="true">
-        <a href="index.html">About</a>
-        <a class="active" href="research.html">Research</a>
-        <a href="publications.html">Publications</a>
-        <a href="talks.html">Talks</a>
+        <a href="index.html#about">About</a>
+        <a class="active" aria-current="page" href="research.html">Research</a>
+        <a href="index.html#publications">Publications</a>
+        <a href="index.html#talks">Talks</a>
         <a href="assets/CV.pdf?v=3ec55c1f010c" target="_blank" rel="noopener">CV</a>
       </div>
     </div>
@@ -124,39 +124,6 @@
 
   </main>
 
-  <!-- ✅ 复用全站折叠菜单 JS -->
-  <script>
-    (function(){
-      const btn = document.getElementById('navToggle');
-      const menu = document.getElementById('navMenu');
-      if(!btn || !menu) return;
-
-      function closeMenu(){
-        menu.classList.remove('open');
-        btn.setAttribute('aria-expanded','false');
-        menu.setAttribute('aria-hidden','true');
-      }
-
-      btn.addEventListener('click', () => {
-        const isOpen = menu.classList.toggle('open');
-        btn.setAttribute('aria-expanded', String(isOpen));
-        menu.setAttribute('aria-hidden', String(!isOpen));
-      });
-
-      document.addEventListener('click', (e) => {
-        if (!menu.classList.contains('open')) return;
-        if (menu.contains(e.target) || btn.contains(e.target)) return;
-        closeMenu();
-      });
-
-      document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape') closeMenu();
-      });
-
-      window.addEventListener('resize', () => {
-        if (window.matchMedia('(min-width: 981px)').matches) closeMenu();
-      });
-    })();
-  </script>
+  <script src="assets/navigation.js"></script>
 </body>
 </html>

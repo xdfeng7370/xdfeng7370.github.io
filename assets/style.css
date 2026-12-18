@@ -7,6 +7,7 @@
   /* ====== 版心宽度（决定页面内容左右边界，影响“整页的留白”） ====== */
   --siteBase: 1300px;
   --siteMax: calc(var(--siteBase));
+  --topbarHeight: 99px; /* 含底部 1px 边框 */
 
   /* ====== 全局颜色 ====== */
   --text: #111827;   /* 主文字颜色（深灰接近黑） */
@@ -55,7 +56,8 @@ body{
 .topbar-inner{
   max-width: var(--siteMax);
   margin: 0 auto;
-  padding: 24px 50px;
+  min-height: calc(var(--topbarHeight) - 1px);
+  padding: 0 50px;
 
   display: flex;
   align-items: center;
@@ -74,6 +76,7 @@ body{
 
 /* 顶栏头像 */
 .avatar{
+  flex-shrink: 0;
   width: 50px;
   height: 50px;
   border-radius: 999px;
@@ -123,6 +126,21 @@ body{
   max-width: var(--siteMax);
   margin: 0 auto;
   padding: 22px 22px 40px;
+}
+
+/* 跳转后为标题保留与首页相同的顶栏下方留白。 */
+.home-section{
+  --sectionOffset: calc(var(--topbarHeight) + 38px);
+  scroll-margin-top: var(--sectionOffset);
+}
+
+.home-section + .home-section{
+  margin-top: 64px;
+}
+
+/* 高屏上也能将最后一节对齐顶栏，扣除 .container 的底部留白。 */
+.home-section:last-child{
+  min-height: calc(100vh - var(--sectionOffset) - 40px);
 }
 
 /* 页面大标题（About / Publications 等） */
@@ -188,6 +206,8 @@ body{
   right: 22px;
   top: calc(100% + 10px);
   width: min(360px, calc(100vw - 44px));
+  max-height: calc(100vh - var(--topbarHeight) - 20px);
+  overflow-y: auto;
   background: #fff;
   border: 1px solid rgba(17,24,39,0.10);
   border-radius: 14px;
@@ -235,10 +255,11 @@ body{
 @media (max-width: 820px){
   :root{
     --siteMax: 100%;
+    --topbarHeight: 69px;
     --heroMaxW: 100%;
     --heroMaxH: 280px;
   }
-  .topbar-inner{ padding: 12px 14px; gap: 14px; }
+  .topbar-inner{ padding: 0 14px; gap: 14px; }
   .avatar{ width: 36px; height: 36px; }
   .brand-name{ font-size: 17px; }
   .container{ max-width: 100%; }
@@ -382,4 +403,60 @@ body{
 @media (max-width: 820px){
   .fig-w-80, .fig-w-70, .fig-w-60, .fig-w-50{ width: 100%; }
   .fig-left, .fig-center, .fig-right{ justify-self: stretch; }
+}
+
+/* ===== Publications ===== */
+.pub-section{
+  color: #b91c1c;
+  font-size: 1.5em;
+  font-weight:400;
+  margin: 18px 0 10px;
+  font-family: var(--font-sans, inherit);
+}
+
+.pub-list + .pub-section{ margin-top: 22px; }
+
+ol.pub-list{
+  margin: 0;
+  padding-left: 2.3em;
+  list-style: decimal;
+  font-size: 18px;
+  line-height: 1.85;
+  font-weight:400;
+}
+ol.pub-list li{ margin: 10px 0; font-weight:400; }
+
+ol.pub-list li::marker{
+  content: counter(list-item) ", ";
+  font-weight:400;
+  font-family: var(--font-sans, inherit);
+}
+
+a.pub-title{
+  font-weight:400;
+  text-decoration: underline;
+  color: inherit;
+}
+a.pub-title:hover{ opacity: .9; }
+
+/* ===== Talks ===== */
+.talks-list{
+  margin: 0;
+  padding-left: 1.4em;
+  font-size: 18px;     /* match index body size */
+  line-height: 1.85;
+}
+
+.talks-list li{
+  margin: 8px 0;
+}
+
+/* role bold but not too heavy */
+.talk-role{
+  font-weight: 600;
+  font-family: var(--font-sans);
+}
+
+@media (max-width: 820px){
+  .talks-list{ font-size: 17px; }
 }

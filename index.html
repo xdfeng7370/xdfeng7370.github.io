@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>About | Xiaodong Feng</title>
+  <title>About, Publications and Talks | Xiaodong Feng</title>
   <link rel="stylesheet" href="assets/style.css" />
 </head>
 
@@ -17,129 +17,237 @@
 
       <!-- ✅ 大屏导航（小屏会被 CSS 隐藏） -->
       <nav class="nav nav-desktop" id="topNav">
-        <a class="active" href="index.html">About</a>
+        <a class="active" aria-current="location" href="#about">About</a>
         <a href="research.html">Research</a>
-        <a href="publications.html">Publications</a>
-        <a href="talks.html">Talks</a>
+        <a href="#publications">Publications</a>
+        <a href="#talks">Talks</a>
         <a href="assets/CV.pdf?v=3ec55c1f010c" target="_blank" rel="noopener">CV</a>
       </nav>
 
       <!-- ✅ 小屏 hamburger（大屏会被 CSS 隐藏） -->
-      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <button class="nav-toggle" id="navToggle" aria-controls="navMenu" aria-label="Open menu" aria-expanded="false">
         &#9776;
       </button>
 
       <!-- ✅ 小屏下拉菜单（默认隐藏） -->
       <div class="nav-menu" id="navMenu" aria-hidden="true">
-        <a class="active" href="index.html">About</a>
+        <a class="active" aria-current="location" href="#about">About</a>
         <a href="research.html">Research</a>
-        <a href="publications.html">Publications</a>
-        <a href="talks.html">Talks</a>
+        <a href="#publications">Publications</a>
+        <a href="#talks">Talks</a>
         <a href="assets/CV.pdf?v=3ec55c1f010c" target="_blank" rel="noopener">CV</a>
       </div>
     </div>
   </header>
 
   <main class="container">
-    <h1 class="page-title">About</h1>
+    <section class="home-section" id="about" aria-labelledby="about-title">
+      <h1 class="page-title" id="about-title">About</h1>
 
-    <div class="hero">
-      <img class="hero-img" src="assets/FXD_Picture.png" alt="hero" />
-    </div>
+      <div class="hero">
+        <img class="hero-img" src="assets/FXD_Picture.png" width="768" height="512" alt="hero" />
+      </div>
 
-    <section class="section">
-      <h2 class="name-title">Xiaodong Feng</h2>
+      <section class="section">
+        <h2 class="name-title">Xiaodong Feng</h2>
 
-      <p>
-I am a Research Assistant Professor at the Institute of Advanced Study, Beijing Normal–Hong Kong Baptist University.
-Before that, I was a postdoctoral researcher at the same institute, working with
-<a href="https://www.math.hkbu.edu.hk/~ttang/" target="_blank" rel="noopener">Prof. Tao Tang</a>.
-I earned my Ph.D. (2024) from the Academy of Mathematics and Systems Science (AMSS), Chinese Academy of Sciences, advised by
-<a href="https://lsec.cc.ac.cn/~tzhou/" target="_blank" rel="noopener">Prof. Tao Zhou</a>,
-and my Bachelor’s degree (2019) in Mathematics from Beijing Normal University.
-      </p>
+        <p>
+          I am a Research Assistant Professor at the Institute of Advanced Study, Beijing Normal–Hong Kong Baptist University.
+          Before that, I was a postdoctoral researcher at the same institute, working with
+          <a href="https://www.math.hkbu.edu.hk/~ttang/" target="_blank" rel="noopener">Prof. Tao Tang</a>.
+          I earned my Ph.D. (2024) from the Academy of Mathematics and Systems Science (AMSS), Chinese Academy of Sciences, advised by
+          <a href="https://lsec.cc.ac.cn/~tzhou/" target="_blank" rel="noopener">Prof. Tao Zhou</a>,
+          and my Bachelor’s degree (2019) in Mathematics from Beijing Normal University.
+        </p>
 
-      <p>
-        My research focuses on scientific machine learning and uncertainty quantification, with an emphasis on efficient surrogate modeling,
-        physics-informed learning, Bayesian inverse problems and data assimilation. 
-      Recently, I have been particularly interested in generative-model-based approaches to data assimilation and rare-event analysis.
-      </p>
+        <p>
+          My research focuses on scientific machine learning and uncertainty quantification, with an emphasis on efficient surrogate modeling,
+          physics-informed learning, Bayesian inverse problems and data assimilation.
+          Recently, I have been particularly interested in generative-model-based approaches to data assimilation and rare-event analysis.
+        </p>
 
-      <p>
-        Email:
-        <a href="mailto:xiaodongfeng@bnbu.edu.cn">xiaodongfeng@bnbu.edu.cn</a>
-      </p>
+        <p>
+          Email:
+          <a href="mailto:xiaodongfeng@bnbu.edu.cn">xiaodongfeng@bnbu.edu.cn</a>
+        </p>
+      </section>
+
+      <section class="news">
+        <h2 class="news-title">News and Recent Updates</h2>
+
+        <ul class="news-list" id="newsList">
+          <li>
+            <span class="news-date">11/2026</span>
+            <span class="news-text">
+              Our paper <a href="https://arxiv.org/abs/2512.18586" target="_blank" rel="noopener">“Overcoming Spectral Bias via Cross-Attention”</a>
+              has been accepted for publication in <em>Journal of Intelligent Algorithms and Scientific Computing</em>.
+            </span>
+          </li>
+
+          <li>
+            <span class="news-date">10/2026</span>
+            <span class="news-text">
+              Our paper <a href="https://doi.org/10.1016/j.jcp.2026.115484" target="_blank" rel="noopener">“Latent representation learning-based model correction and uncertainty quantification for PDEs”</a>
+              has been accepted for publication in <em>Journal of Computational Physics</em>.
+            </span>
+          </li>
+
+          <li>
+            <span class="news-date">09/2026</span>
+            <span class="news-text">
+              Our new preprint <a href="https://arxiv.org/abs/2609.36615" target="_blank" rel="noopener">“CI-PINN: Causal Integral Physics-Informed Neural Network for Solving Evolution Equations”</a>
+              is now on arXiv.
+            </span>
+          </li>
+
+          <li>
+            <span class="news-date">06/2026</span>
+            <span class="news-text">
+              Our paper <a href="https://arxiv.org/abs/2409.02810" target="_blank" rel="noopener">“A hybrid FEM-PINN method for time-dependent partial differential equations”</a>
+              has been accepted for publication in <em>Communications in Computational Physics</em>.
+            </span>
+          </li>
+
+          <li>
+            <span class="news-date">04/2026</span>
+            <span class="news-text">
+              Our new preprint <a href="https://arxiv.org/abs/2604.07169" target="_blank" rel="noopener">“Amortized Filtering and Smoothing with Conditional Normalizing Flows”</a>
+              is now on arXiv.
+            </span>
+          </li>
+
+          <li>
+            <span class="news-date">02/2026</span>
+            <span class="news-text">
+              Our paper <a href="https://global-sci.com/index.php/cicp/article/view/23347" target="_blank" rel="noopener">“Integral Regularization PINNs for Evolution Equations”</a>
+              is now online in <em>Communications in Computational Physics</em>.
+            </span>
+          </li>
+
+          <li>
+            <span class="news-date">07/2025</span>
+            <span class="news-text">
+              Our new preprint
+              <a href="https://arxiv.org/abs/2507.22493" target="_blank" rel="noopener">
+                “LVM-GP: Uncertainty-Aware PDE Solver via Coupling Latent Variable Model and Gaussian Process”
+              </a>
+              is now on arXiv.
+            </span>
+          </li>
+        </ul>
+        <div class="news-controls" id="newsControls" hidden>
+          <button class="news-toggle" id="newsToggle" type="button" aria-expanded="false" aria-controls="newsList">Show older news</button>
+        </div>
+      </section>
     </section>
 
+    <section class="home-section" id="publications" aria-labelledby="publications-title">
+      <h2 class="page-title" id="publications-title">Publications</h2>
 
-<section class="news">
-  <h2 class="news-title">News and Recent Updates</h2>
+      <h3 class="pub-section">Submitted:</h3>
+      <ol id="submittedList" class="pub-list" reversed></ol>
 
-  <ul class="news-list" id="newsList">
-    <li>
-      <span class="news-date">11/2026</span>
-      <span class="news-text">
-        Our paper <a href="https://arxiv.org/abs/2512.18586" target="_blank" rel="noopener">“Overcoming Spectral Bias via Cross-Attention”</a>
-        has been accepted for publication in <em>Journal of Intelligent Algorithms and Scientific Computing</em>.
-      </span>
-    </li>
+      <h3 class="pub-section">Published:</h3>
+      <ol id="publishedList" class="pub-list" reversed></ol>
+      <script src="assets/publications.js"></script>
+    </section>
 
-    <li>
-      <span class="news-date">10/2026</span>
-      <span class="news-text">
-        Our paper <a href="https://doi.org/10.1016/j.jcp.2026.115484" target="_blank" rel="noopener">“Latent representation learning-based model correction and uncertainty quantification for PDEs”</a>
-        has been accepted for publication in <em>Journal of Computational Physics</em>.
-      </span>
-    </li>
+    <section class="home-section" id="talks" aria-labelledby="talks-title">
+      <h2 class="page-title" id="talks-title">Talks</h2>
 
-    <li>
-      <span class="news-date">09/2026</span>
-      <span class="news-text">
-        Our new preprint <a href="https://arxiv.org/abs/2609.36615" target="_blank" rel="noopener">“CI-PINN: Causal Integral Physics-Informed Neural Network for Solving Evolution Equations”</a>
-        is now on arXiv.
-      </span>
-    </li>
+      <ul class="talks-list">
+        <!-- reverse chronological order (latest first) -->
+        <li>
+          <span class="talk-role">Invited mini-symposium speaker:</span>
+          International conference on Adaptive Modeling and Simulation, Barcelona, Spain, June 14-16, 2027
+        </li>
 
-    <li>
-      <span class="news-date">06/2026</span>
-      <span class="news-text">
-        Our paper <a href="https://arxiv.org/abs/2409.02810" target="_blank" rel="noopener">“A hybrid FEM-PINN method for time-dependent partial differential equations”</a>
-        has been accepted for publication in <em>Communications in Computational Physics</em>.
-      </span>
-    </li>
+        <li>
+          <span class="talk-role">Invited speaker:</span>
+          BNBU-HKBU Symposium for Mathematical Learning and Computation, Beijing Normal-Hong Kong Baptist University, December 18-20, 2026
+        </li>
 
-    <li>
-      <span class="news-date">04/2026</span>
-      <span class="news-text">
-        Our new preprint <a href="https://arxiv.org/abs/2604.07169" target="_blank" rel="noopener">“Amortized Filtering and Smoothing with Conditional Normalizing Flows”</a>
-        is now on arXiv.
-      </span>
-    </li>
+        <li>
+          <span class="talk-role">Invited speaker:</span>
+          应用数学青年论坛, East China Normal University, November 16–17, 2026
+        </li>
 
-    <li>
-      <span class="news-date">02/2026</span>
-      <span class="news-text">
-        Our paper <a href="https://global-sci.com/index.php/cicp/article/view/23347" target="_blank" rel="noopener">“Integral Regularization PINNs for Evolution Equations”</a>
-        is now online in <em>Communications in Computational Physics</em>.
-      </span>
-    </li>
+        <li>
+          <span class="talk-role">Invited speaker:</span>
+          Research talk at Central South University, November 14, 2026
+        </li>
 
-    <li>
-      <span class="news-date">07/2025</span>
-      <span class="news-text">
-        Our new preprint
-        <a href="https://arxiv.org/abs/2507.22493" target="_blank" rel="noopener">
-          “LVM-GP: Uncertainty-Aware PDE Solver via Coupling Latent Variable Model and Gaussian Process”
-        </a>
-        is now on arXiv.
-      </span>
-    </li>
-  </ul>
-  <div class="news-controls" id="newsControls" hidden>
-    <button class="news-toggle" id="newsToggle" type="button" aria-expanded="false" aria-controls="newsList">Show older news</button>
-  </div>
-</section>
-    
+        <li>
+          <span class="talk-role">Invited speaker:</span>
+          智能计算前沿理论与应用研讨会, Shanghai Normal University, September 18-20, 2026
+        </li>
+
+        <li>
+          <span class="talk-role">Minisymposium organizer:</span>
+          Machine Learning Methods for Stochastic Dynamics, EASIAM 2026, Jeju Island, Korea, August 23–27, 2026
+        </li>
+
+        <li>
+          <span class="talk-role">Invited speaker:</span>
+          Research talk at Shanghai Normal University, August 21, 2026
+        </li>
+
+        <li>
+          <span class="talk-role">Invited speaker:</span>
+          Workshop on Data-Driven and Scientific Computing, Beijing Normal-Hong Kong Baptist University, June 11-12, 2026.
+        </li>
+
+        <li>
+          <span class="talk-role">Poster presentation:</span>
+          Summer School on Numerical Methods for Random Differential Problems, EPFL, Lausanne, Switzerland, June 2–5, 2026
+        </li>
+
+        <li>
+          <span class="talk-role">Invited speaker:</span>
+          Workshop on Uncertainty Quantification in Scientific Computing, Xi’an Jiaotong University, May 22–24, 2026
+        </li>
+
+        <li>
+          <span class="talk-role">Invited speaker:</span>
+          Workshop on Uncertainty Quantification, Shanghai University, Apr. 24-26, 2026
+        </li>
+
+        <li>
+          <span class="talk-role">Invited speaker:</span>
+          Workshop on Deep Learning and Scientific computing, Henan Academy of Sciences, Apr. 3-6, 2026
+        </li>
+
+        <li>
+          <span class="talk-role">Invited speaker:</span>
+          Workshop on High-Dimensional Problems and Inverse Problems, Hunan Normal University, December 2025
+        </li>
+
+        <li>
+          <span class="talk-role">Invited speaker:</span>
+          Research talk at Hunan University, November 2025
+        </li>
+
+        <li>
+          <span class="talk-role">Invited speaker:</span>
+          Research talk at Beijing Normal–Hong Kong Baptist University, September 2025
+        </li>
+
+        <li>
+          <span class="talk-role">Invited speaker:</span>
+          Workshop at Guangdong Polytechnic Normal University, May 2025
+        </li>
+
+        <li>
+          <span class="talk-role">Invited speaker:</span>
+          International Conference on Theory and Scientific Computing of Navier–Stokes, POSTECH, Korea, Jan. 13–17, 2025
+        </li>
+
+        <li>
+          <span class="talk-role">Contributed talk:</span>
+          SIAM UQ 2024, Trieste, Italy, Feb. 27–Mar. 1, 2024
+        </li>
+      </ul>
+    </section>
   </main>
 
   <script>
@@ -166,38 +274,7 @@ and my Bachelor’s degree (2019) in Mathematics from Beijing Normal University.
         updateNews();
       });
     })();
-
-    (function(){
-      const btn = document.getElementById('navToggle');
-      const menu = document.getElementById('navMenu');
-      if(!btn || !menu) return;
-
-      function closeMenu(){
-        menu.classList.remove('open');
-        btn.setAttribute('aria-expanded','false');
-        menu.setAttribute('aria-hidden','true');
-      }
-
-      btn.addEventListener('click', () => {
-        const isOpen = menu.classList.toggle('open');
-        btn.setAttribute('aria-expanded', String(isOpen));
-        menu.setAttribute('aria-hidden', String(!isOpen));
-      });
-
-      document.addEventListener('click', (e) => {
-        if (!menu.classList.contains('open')) return;
-        if (menu.contains(e.target) || btn.contains(e.target)) return;
-        closeMenu();
-      });
-
-      document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape') closeMenu();
-      });
-
-      window.addEventListener('resize', () => {
-        if (window.matchMedia('(min-width: 981px)').matches) closeMenu();
-      });
-    })();
   </script>
+  <script src="assets/navigation.js"></script>
 </body>
 </html>
